@@ -18,3 +18,8 @@ node_modules
 listmonk
 dist/*
 uploads/
+
+# Security: ignore real env files (keep .env.example tracked as template)
+.env
+.env.*
+!.env.example
