@@ -18,3 +18,8 @@ node_modules
 listmonk
 dist/*
 uploads/
+
+# Secrets locaux (standards IDO)
+.env
+.env.*
+!.env.example
